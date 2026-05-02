@@ -1,0 +1,7 @@
+{
+  "name": "harcamaApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
